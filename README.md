@@ -15,9 +15,9 @@ O projeto foi construído em **HTML, CSS e JavaScript puro no Frontend** + **Nod
 
 ### Passo a passo
 ```bash
-# 1. Clone o repositório (substitua pela URL deste repositório no GitHub)
-git clone <URL_DO_REPOSITORIO>
-cd barman-drinks-mvp
+# 1. Clone o repositório oficial do projeto
+git clone https://github.com/davidrodrixyz2020/Fab-s-Man-MVP.git
+cd Fab-s-Man-MVP
 
 # 2. Inicie o servidor Backend + Frontend
 node server.js
