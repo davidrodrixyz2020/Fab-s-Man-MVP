@@ -1,0 +1,235 @@
+{
+  "config": {
+    "nomeMarca": "Fab's Bar",
+    "subtituloMarca": "Bartender • Drinks • Eventos",
+    "whatsappBarman": "5531912345678",
+    "telefoneExibicao": "(31) 91234-5678",
+    "emailContato": "contato@fabsbar.com.br",
+    "dosesMediasPorConvidadoHora": 0.9,
+    "convidadosPorBarman": 50
+  },
+  "categorias": [
+    { "id": "classicos", "nome": "Clássicos de Bar" },
+    { "id": "frutados", "nome": "Frutados & Tropicais" },
+    { "id": "cremosos", "nome": "Cremosos Especiais" },
+    { "id": "opcao-sem-alcool", "nome": "Com Opção Sem Álcool" }
+  ],
+  "drinks": [
+    {
+      "id": "mojito",
+      "codigo": "FAB-001",
+      "nome": "Mojito",
+      "categoria": "classicos",
+      "categoriaNome": "Clássicos de Bar",
+      "base": "Rum",
+      "teor": "16% vol.",
+      "aceitaSemAlcool": false,
+      "semAlcool": false,
+      "perfil": "Refrescância e sabor em cada gole",
+      "copo": "Copo Long Drink / Rocks",
+      "destaque": true,
+      "imagem": "/img/mojito.jpg",
+      "descricao": "Um drink refrescante e clássico, feito com rum, limão, hortelã fresca macerada suavemente e água com gás. Perfeito para qualquer ocasião!",
+      "ingredientes": [
+        { "item": "Rum Carta Branca", "tipo": "Destilado", "mlPorDose": 50, "alcoolico": true },
+        { "item": "Suco e Gomos de Limão Taiti", "tipo": "Cítrico", "mlPorDose": 30 },
+        { "item": "Xarope Simples / Açúcar", "tipo": "Xarope", "mlPorDose": 20 },
+        { "item": "Água com Gás", "tipo": "Mixer", "mlPorDose": 90 },
+        { "item": "Ramos de Hortelã Fresca", "tipo": "Guarnição", "unidadesPorDose": 1 }
+      ]
+    },
+    {
+      "id": "caipirinha",
+      "codigo": "FAB-002",
+      "nome": "Caipirinha",
+      "categoria": "classicos",
+      "categoriaNome": "Clássicos de Bar",
+      "base": "Cachaça",
+      "teor": "20% vol.",
+      "aceitaSemAlcool": false,
+      "semAlcool": false,
+      "perfil": "Simples, refrescante e perfeita para qualquer ocasião",
+      "copo": "Copo Rocks Baixo",
+      "destaque": true,
+      "imagem": "/img/caipirinha.jpg",
+      "descricao": "O drink brasileiro mais amado! Uma combinação perfeita de cachaça selecionada, limão taiti fresco e açúcar na medida certa — refrescante, simples e incrivelmente saboroso.",
+      "ingredientes": [
+        { "item": "Cachaça Artesanal Branca", "tipo": "Destilado", "mlPorDose": 60, "alcoolico": true },
+        { "item": "Limão Taiti em Gomos", "tipo": "Cítrico", "unidadesPorDose": 1 },
+        { "item": "Açúcar Refinado / Xarope", "tipo": "Adoçante", "mlPorDose": 20 }
+      ]
+    },
+    {
+      "id": "strawberry",
+      "codigo": "FAB-003",
+      "nome": "Strawberry",
+      "categoria": "frutados",
+      "categoriaNome": "Frutados & Tropicais",
+      "base": "Vodka",
+      "teor": "15% vol.",
+      "aceitaSemAlcool": false,
+      "semAlcool": false,
+      "perfil": "Refrescante, frutado e envolvente",
+      "copo": "Copo Long Drink",
+      "destaque": true,
+      "imagem": "/img/strawberry.jpg",
+      "descricao": "Um drink refrescante e envolvente, feito com morangos frescos, folhas de hortelã, rodelas de limão e destilado leve. Perfeito para celebrar qualquer momento!",
+      "ingredientes": [
+        { "item": "Vodka Premium (Destilado Leve)", "tipo": "Destilado", "mlPorDose": 50, "alcoolico": true },
+        { "item": "Morangos Frescos", "tipo": "Fruta", "unidadesPorDose": 4 },
+        { "item": "Limão Taiti Fresco", "tipo": "Cítrico", "mlPorDose": 20 },
+        { "item": "Xarope Simples", "tipo": "Xarope", "mlPorDose": 15 },
+        { "item": "Hortelã Fresca", "tipo": "Guarnição", "unidadesPorDose": 1 }
+      ]
+    },
+    {
+      "id": "tropical-fizz",
+      "codigo": "FAB-004",
+      "nome": "Tropical Fizz",
+      "categoria": "frutados",
+      "categoriaNome": "Frutados & Tropicais",
+      "base": "Vodka ou Sem Álcool",
+      "teor": "Com ou Sem Álcool",
+      "aceitaSemAlcool": true,
+      "semAlcool": true,
+      "perfil": "Tropical, borbulhante e vibrante",
+      "copo": "Copo Rocks / Long Drink",
+      "destaque": true,
+      "imagem": "/img/tropical-fizz.jpg",
+      "descricao": "Um drink refrescante e tropical feito para festas, combinando polpa de maracujá com pedaços de abacaxi e morango. Opção com álcool ou sem álcool, perfeito para celebrar!",
+      "ingredientes": [
+        { "item": "Vodka Premium (versão alcoólica)", "tipo": "Destilado", "mlPorDose": 45, "alcoolico": true },
+        { "item": "Polpa Fresca de Maracujá", "tipo": "Fruta", "mlPorDose": 35 },
+        { "item": "Abacaxi em Cubos", "tipo": "Fruta", "unidadesPorDose": 2 },
+        { "item": "Morangos Frescos", "tipo": "Fruta", "unidadesPorDose": 2 },
+        { "item": "Água com Gás / Refrigerante Cítrico", "tipo": "Mixer", "mlPorDose": 80 },
+        { "item": "Hortelã Fresca", "tipo": "Guarnição", "unidadesPorDose": 1 }
+      ]
+    },
+    {
+      "id": "kiwi-cremoso",
+      "codigo": "FAB-005",
+      "nome": "Kiwi Cremoso",
+      "categoria": "cremosos",
+      "categoriaNome": "Cremosos Especiais",
+      "base": "Vodka ou Sem Álcool",
+      "teor": "Com ou Sem Álcool",
+      "aceitaSemAlcool": true,
+      "semAlcool": true,
+      "perfil": "Cremoso, cítrico e refrescante",
+      "copo": "Copo Long Drink",
+      "destaque": false,
+      "imagem": "/img/kiwi-cremoso.jpg",
+      "descricao": "Um drink cremoso e refrescante feito com kiwi fresco fatiado, leite condensado, refrigerante cítrico e água com gás. Opção com álcool ou sem álcool, ideal para festas!",
+      "ingredientes": [
+        { "item": "Vodka Premium (versão alcoólica)", "tipo": "Destilado", "mlPorDose": 45, "alcoolico": true },
+        { "item": "Kiwi Fresco", "tipo": "Fruta", "unidadesPorDose": 1 },
+        { "item": "Leite Condensado", "tipo": "Cremoso", "mlPorDose": 30 },
+        { "item": "Refrigerante Cítrico", "tipo": "Mixer", "mlPorDose": 50 },
+        { "item": "Água com Gás", "tipo": "Mixer", "mlPorDose": 50 },
+        { "item": "Hortelã Fresca", "tipo": "Guarnição", "unidadesPorDose": 1 }
+      ]
+    },
+    {
+      "id": "morango-cremoso",
+      "codigo": "FAB-006",
+      "nome": "Morango Cremoso",
+      "categoria": "cremosos",
+      "categoriaNome": "Cremosos Especiais",
+      "base": "Vodka ou Sem Álcool",
+      "teor": "Com ou Sem Álcool",
+      "aceitaSemAlcool": true,
+      "semAlcool": true,
+      "perfil": "Doce equilibrado, cremoso e festivo",
+      "copo": "Copo Long Drink",
+      "destaque": true,
+      "imagem": "/img/morango-cremoso.jpg",
+      "descricao": "Um drink refrescante e cremoso feito com morangos frescos selecionados, leite condensado, refrigerante cítrico e água com gás. Opção com álcool ou sem álcool, perfeito para festas!",
+      "ingredientes": [
+        { "item": "Vodka Premium (versão alcoólica)", "tipo": "Destilado", "mlPorDose": 45, "alcoolico": true },
+        { "item": "Morangos Frescos", "tipo": "Fruta", "unidadesPorDose": 4 },
+        { "item": "Leite Condensado", "tipo": "Cremoso", "mlPorDose": 30 },
+        { "item": "Refrigerante Cítrico", "tipo": "Mixer", "mlPorDose": 50 },
+        { "item": "Água com Gás", "tipo": "Mixer", "mlPorDose": 50 },
+        { "item": "Hortelã Fresca", "tipo": "Guarnição", "unidadesPorDose": 1 }
+      ]
+    },
+    {
+      "id": "maracuja-cremoso",
+      "codigo": "FAB-007",
+      "nome": "Maracujá",
+      "categoria": "cremosos",
+      "categoriaNome": "Cremosos Especiais",
+      "base": "Vodka ou Sem Álcool",
+      "teor": "Com ou Sem Álcool",
+      "aceitaSemAlcool": true,
+      "semAlcool": true,
+      "perfil": "Tropical, aveludado e marcante",
+      "copo": "Copo Long Drink",
+      "destaque": false,
+      "imagem": "/img/maracuja.jpg",
+      "descricao": "Um drink refrescante e cremoso feito com polpa natural de maracujá, leite condensado, refrigerante cítrico e água com gás. Opção com álcool ou sem álcool, perfeito para festas!",
+      "ingredientes": [
+        { "item": "Vodka Premium (versão alcoólica)", "tipo": "Destilado", "mlPorDose": 45, "alcoolico": true },
+        { "item": "Polpa Natural de Maracujá", "tipo": "Fruta", "mlPorDose": 45 },
+        { "item": "Leite Condensado", "tipo": "Cremoso", "mlPorDose": 30 },
+        { "item": "Refrigerante Cítrico", "tipo": "Mixer", "mlPorDose": 50 },
+        { "item": "Água com Gás", "tipo": "Mixer", "mlPorDose": 50 },
+        { "item": "Hortelã e Rodela de Limão", "tipo": "Guarnição", "unidadesPorDose": 1 }
+      ]
+    },
+    {
+      "id": "maracuja-com-morango",
+      "codigo": "FAB-008",
+      "nome": "Maracujá com Morango",
+      "categoria": "cremosos",
+      "categoriaNome": "Cremosos Especiais",
+      "base": "Vodka ou Sem Álcool",
+      "teor": "Com ou Sem Álcool",
+      "aceitaSemAlcool": true,
+      "semAlcool": true,
+      "perfil": "Contraste cítrico e doce, super cremoso",
+      "copo": "Copo Long Drink",
+      "destaque": true,
+      "imagem": "/img/maracuja-com-morango.jpg",
+      "descricao": "Um drink refrescante e cremoso feito para festas, combinando maracujá e morango com leite condensado, refrigerante cítrico e água com gás. Opção com álcool ou sem álcool, perfeito para celebrar!",
+      "ingredientes": [
+        { "item": "Vodka Premium (versão alcoólica)", "tipo": "Destilado", "mlPorDose": 45, "alcoolico": true },
+        { "item": "Polpa Natural de Maracujá", "tipo": "Fruta", "mlPorDose": 30 },
+        { "item": "Morangos Frescos", "tipo": "Fruta", "unidadesPorDose": 3 },
+        { "item": "Leite Condensado", "tipo": "Cremoso", "mlPorDose": 30 },
+        { "item": "Refrigerante Cítrico", "tipo": "Mixer", "mlPorDose": 50 },
+        { "item": "Água com Gás", "tipo": "Mixer", "mlPorDose": 50 },
+        { "item": "Hortelã e Rodela de Limão", "tipo": "Guarnição", "unidadesPorDose": 1 }
+      ]
+    }
+  ],
+  "avaliacoes": [
+    {
+      "id": 1,
+      "autor": "Mariana & Lucas",
+      "evento": "Casamento · 120 convidados · 6h de festa",
+      "nota": 5,
+      "comentario": "O Maracujá com Morango e o Mojito do Fab's Bar foram sensação na festa! As versões sem álcool também fizeram o maior sucesso."
+    },
+    {
+      "id": 2,
+      "autor": "Rafael Mendes",
+      "evento": "Aniversário de 30 anos · 45 convidados · 5h de festa",
+      "nota": 5,
+      "comentario": "Escolhi comprar os ingredientes por conta própria e a lista calculada na comanda do site bateu certinho, sem desperdício!"
+    },
+    {
+      "id": 3,
+      "autor": "Camila Ferreira",
+      "evento": "Confraternização · 80 convidados · 4h de festa",
+      "nota": 5,
+      "comentario": "Caipirinha impecável, Kiwi Cremoso delicioso e atendimento super pontual. Fechamos tudo rápido enviando a comanda pelo WhatsApp."
+    }
+  ],
+  "datasOcupadas": [
+    "2026-12-31"
+  ],
+  "comandas": [],
+  "mensagensContato": []
+}

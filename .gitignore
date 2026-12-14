@@ -1,0 +1,13 @@
+# Dependências e ambiente
+node_modules/
+.env
+.env.*
+
+# Arquivos temporários do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Scripts locais de publicação inicial
+publicar_github.bat
+publicar_github.ps1

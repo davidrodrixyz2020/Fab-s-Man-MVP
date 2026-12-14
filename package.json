@@ -1,0 +1,19 @@
+{
+  "name": "barman-drinks-mvp",
+  "version": "1.0.0",
+  "description": "Sistema Web de Catálogo e Comanda Inteligente em Tempo Real para Barman de Eventos",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "barman",
+    "coquetelaria",
+    "eventos",
+    "comanda",
+    "whatsapp",
+    "api"
+  ],
+  "license": "MIT"
+}

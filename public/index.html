@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fab's Bar · Bartender, Drinks &amp; Eventos</title>
+  <link rel="icon" id="siteFavicon" type="image/png" href="/img/logo-fabs-bar.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Habibi&family=Homemade+Apple&family=Ibarra+Real+Nova:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <!-- ================= HEADER GLOBAL COM LOGO FAB'S BAR SEM FUNDO ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Fab's Bar — Ir para o início">
+        <img
+          src="/img/logo-fabs-bar.png"
+          data-raw-src="/img/logo-fabs-bar-raw.jpg"
+          alt="Fab's Bar — Bartender, Drinks e Eventos"
+          class="brand-logo-img js-fabs-logo"
+        />
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#inicio">Página inicial</a>
+        <a href="#sobre">Sobre nós</a>
+        <a href="#catalogo">Cardápio</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#contato">Contato</a>
+        <a href="/painel.html" class="nav-painel-link">Painel Barman</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="btnHeaderBusca" title="Buscar drink no cardápio" aria-label="Buscar drink">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="16.65" y1="16.65" x2="21" y2="21"></line>
+          </svg>
+        </button>
+
+        <button type="button" class="comanda-trigger-btn" id="btnAbrirComanda" aria-label="Abrir comanda da festa">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"></path>
+            <rect x="9" y="3" width="6" height="4" rx="1"></rect>
+            <line x1="9" y1="12" x2="15" y2="12"></line>
+            <line x1="9" y1="16" x2="13" y2="16"></line>
+          </svg>
+          <span class="comanda-trigger-label">Comanda</span>
+          <span class="comanda-badge" id="comandaBadge">0</span>
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" id="btnMenuMobile" aria-label="Abrir menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile -->
+    <nav class="mobile-drawer-nav" id="menuMobile" hidden>
+      <a href="#inicio" class="mobile-nav-link">Página inicial</a>
+      <a href="#catalogo" class="mobile-nav-link">Cardápio de Drinks</a>
+      <a href="#sobre" class="mobile-nav-link">Sobre nós</a>
+      <a href="#avaliacoes" class="mobile-nav-link">Avaliações</a>
+      <a href="#contato" class="mobile-nav-link">Contato</a>
+      <button type="button" class="mobile-nav-link mobile-nav-comanda" id="btnMenuAbrirComanda">
+        Minha Comanda (<span id="comandaBadgeMobile">0</span>)
+      </button>
+      <a href="/painel.html" class="mobile-nav-link mobile-nav-muted">Painel de Comandas (Barman)</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= HERO COM DESTAQUE DA LOGO TRANSPARENTE FAB'S BAR ================= -->
+    <section id="inicio" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow-tag">Bartender • Drinks • Eventos</span>
+          <h1>Misturando sabores<br />Transformando momentos em experiências</h1>
+          <p class="hero-handwritten">
+            Frescor e sabor em cada gole — coquetelaria clássica e cremosa para tornar a sua festa inesquecível.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#catalogo" class="btn btn-primary">Explorar cardápio</a>
+            <a href="#avaliacoes" class="btn btn-dark">Avaliações</a>
+          </div>
+
+          <div class="how-it-works-strip">
+            <div class="step-pill"><strong>1.</strong> Escolha os drinks</div>
+            <div class="step-pill"><strong>2.</strong> Defina horas e fornecedor</div>
+            <div class="step-pill"><strong>3.</strong> Envie a comanda via WhatsApp</div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-orb"></div>
+          <img
+            src="/img/logo-fabs-bar.png"
+            data-raw-src="/img/logo-fabs-bar-raw.jpg"
+            alt="Emblema Fab's Bar — Bartender, Drinks e Eventos"
+            class="hero-logo-showcase js-fabs-logo"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SOBRE NÓS & OBJETIVO (COM AS FOTOS ORIGINAIS DO FIGMA) ================= -->
+    <section id="sobre" class="about-section">
+      <div class="container about-grid">
+        <article class="about-card">
+          <div class="about-text">
+            <h2>Sobre nós</h2>
+            <p>
+              No <strong>Fab's Bar</strong>, somos especialistas em transformar eventos em experiências memoráveis através
+              da coquetelaria. Levamos a estrutura completa, simpatia e o preparo artesanal de drinks clássicos, tropicais e
+              cremosos diretamente para a sua festa.
+            </p>
+          </div>
+          <img
+            src="/img/sobre-nos.jpg"
+            onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1574096079513-d8259312b785?auto=format&fit=crop&w=800&q=80';"
+            alt="Bartender do Fab's Bar preparando coquetel em taça"
+            class="about-img"
+          />
+        </article>
+
+        <article class="about-card about-card-reverse">
+          <img
+            src="/img/nosso-objetivo.jpg"
+            onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1560512823-829485b8bf24?auto=format&fit=crop&w=800&q=80';"
+            alt="Bartender servindo drink artesanal no balcão do evento"
+            class="about-img"
+          />
+          <div class="about-text">
+            <h2>Nosso objetivo</h2>
+            <p>
+              Elevar o padrão de entretenimento do seu evento com opções deliciosas — com álcool e sem álcool para todos os
+              convidados — e total flexibilidade: nós fornecemos todos os insumos ou calculamos a lista exata caso você
+              prefira ser o fornecedor.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= DIFERENCIAIS ================= -->
+    <section class="pillars-section">
+      <div class="container pillars-grid">
+        <article class="pillar-card">
+          <div class="pillar-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              <polyline points="9 12 11 14 15 10"></polyline>
+            </svg>
+          </div>
+          <h3>100% Seguro</h3>
+          <p>
+            Contrate com total tranquilidade e zero imprevistos. Trabalhamos com pontualidade rigorosa, organização impecável
+            do bar e ingredientes sempre frescos e selecionados.
+          </p>
+        </article>
+
+        <article class="pillar-card">
+          <div class="pillar-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+          </div>
+          <h3>Atendimento Humano</h3>
+          <p>
+            Acreditamos que o sucesso de um bar vai muito além da receita no copo; está na forma como cada convidado é
+            recebido do início ao fim da comemoração.
+          </p>
+        </article>
+
+        <article class="pillar-card">
+          <div class="pillar-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M8 22h8"></path>
+              <path d="M12 15v7"></path>
+              <path d="M19 3H5l7 12 7-12z"></path>
+            </svg>
+          </div>
+          <h3>Opções Com &amp; Sem Álcool</h3>
+          <p>
+            Dos clássicos Mojito e Caipirinha aos nossos famosos drinks Cremosos e Tropical Fizz disponíveis tanto com álcool
+            quanto sem álcool para toda a festa brindar junta.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= CARDÁPIO OFICIAL FAB'S BAR ================= -->
+    <section id="catalogo" class="catalog-section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Cardápio Fab's Bar</h2>
+          <p>
+            Selecione os drinks que deseja no seu evento. Na comanda ao lado, cruzamos automaticamente os ingredientes,
+            versões com/sem álcool e as horas de serviço para enviar o pedido direto no WhatsApp.
+          </p>
+        </div>
+
+        <div class="filters-panel">
+          <div class="filter-box">
+            <label for="inputBusca">Buscar Drink ou Fruta</label>
+            <input
+              type="search"
+              id="inputBusca"
+              class="filter-control"
+              placeholder="Ex: Morango, Maracujá, Kiwi, Mojito, Limão..."
+            />
+          </div>
+
+          <div class="filter-box">
+            <label for="selectCategoria">Filtre Por Categoria</label>
+            <select id="selectCategoria" class="filter-control">
+              <option value="todas">Todas as categorias</option>
+            </select>
+          </div>
+
+          <div class="filter-box">
+            <label for="selectBase">Filtre Por Base / Álcool</label>
+            <select id="selectBase" class="filter-control">
+              <option value="todas">Todas as bases</option>
+            </select>
+          </div>
+
+          <div class="filter-box filter-box-actions">
+            <label for="selectOrdenar">Ordenação</label>
+            <div class="filter-actions-row">
+              <select id="selectOrdenar" class="filter-control">
+                <option value="destaque">Destaques Fab's Bar</option>
+                <option value="az">Nome (A - Z)</option>
+                <option value="za">Nome (Z - A)</option>
+              </select>
+              <button type="button" id="btnLimparFiltros" class="btn btn-primary btn-clear-filters">
+                LIMPAR FILTROS
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-meta-bar">
+          <p id="contadorResultados">Carregando cardápio...</p>
+          <button type="button" class="btn btn-outline-accent" id="btnIrParaComandaTopo">
+            Ver Comanda (<span id="comandaContadorCatalogo">0</span> selecionados)
+          </button>
+        </div>
+
+        <!-- Grid com as 8 Artes Oficiais Fab's Bar -->
+        <div class="drinks-grid" id="drinksGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ================= AVALIAÇÕES ================= -->
+    <section id="avaliacoes" class="reviews-section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Avaliações de Eventos</h2>
+          <p>O que anfitriões e convidados dizem sobre o Fab's Bar.</p>
+        </div>
+        <div class="reviews-grid" id="reviewsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ================= CTA BANNER ================= -->
+    <section class="cta-banner-section">
+      <div class="container cta-banner-box">
+        <h2>O que está esperando?<br />Monte a comanda da sua festa já!</h2>
+        <div class="cta-banner-buttons">
+          <button type="button" class="btn btn-primary btn-lg" id="btnBannerAbrirComanda">
+            Abrir Minha Comanda
+          </button>
+          <a href="#sobre" class="btn btn-dark btn-lg">Sobre nós</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTATO ================= -->
+    <section id="contato" class="contact-section">
+      <div class="container contact-grid">
+        <div class="contact-channels">
+          <h2>Entre em contato conosco!</h2>
+          <h3>Canais de atendimento</h3>
+          <ul class="channel-list">
+            <li>
+              <span class="channel-icon">📱</span>
+              <span id="txtTelefone1">(31) 91234-5678</span>
+            </li>
+            <li>
+              <span class="channel-icon">💬</span>
+              <span id="txtTelefone2">WhatsApp: (31) 91234-5678</span>
+            </li>
+            <li>
+              <span class="channel-icon">✉️</span>
+              <a href="mailto:contato@fabsbar.com.br" id="linkEmailContato">contato@fabsbar.com.br</a>
+            </li>
+          </ul>
+          <p class="contact-hint">
+            Para receber seu orçamento rápido, escolha as opções no
+            <a href="#catalogo">Cardápio</a> e envie sua <strong>Comanda Inteligente</strong> direto para o WhatsApp do Fab's Bar!
+          </p>
+        </div>
+
+        <form id="formContato" class="contact-form-box">
+          <h3>Formulário de Contato</h3>
+          <input type="text" name="nome" placeholder="Nome *" required class="form-input" />
+          <input type="tel" name="telefone" placeholder="Telefone / WhatsApp" class="form-input" />
+          <input type="email" name="email" placeholder="E-mail" class="form-input" />
+          <input type="text" name="assunto" placeholder="Assunto" class="form-input" />
+          <textarea name="mensagem" rows="4" placeholder="Mensagem *" required class="form-input"></textarea>
+          <button type="submit" class="btn btn-primary btn-block">Enviar</button>
+          <p id="feedbackContato" class="form-feedback" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= RODAPÉ COM LOGO SEM FUNDO ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#inicio" class="brand" aria-label="Fab's Bar">
+        <img
+          src="/img/logo-fabs-bar.png"
+          data-raw-src="/img/logo-fabs-bar-raw.jpg"
+          alt="Fab's Bar"
+          class="brand-logo-footer js-fabs-logo"
+        />
+      </a>
+      <div class="footer-links">
+        <button type="button" class="link-button" id="btnAbrirTermos">Políticas e termos de uso</button>
+        <a href="/painel.html">Painel do Barman</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= MODAL DE FICHA TÉCNICA DO DRINK ================= -->
+  <div class="modal-backdrop" id="modalDrink" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalDrinkTitulo">
+      <button type="button" class="modal-close-btn" id="btnFecharModalDrink" aria-label="Fechar detalhes">✕</button>
+      <div id="modalDrinkConteudo"></div>
+    </div>
+  </div>
+
+  <!-- ================= DRAWER LATERAL: COMANDA INTELIGENTE EM TEMPO REAL ================= -->
+  <div class="drawer-backdrop" id="drawerComandaBackdrop" hidden></div>
+  <aside class="comanda-drawer" id="drawerComanda" aria-labelledby="tituloDrawerComanda" hidden>
+    <div class="drawer-header">
+      <div class="drawer-brand-row">
+        <img
+          src="/img/logo-fabs-bar.png"
+          data-raw-src="/img/logo-fabs-bar-raw.jpg"
+          alt="Fab's Bar"
+          class="drawer-logo js-fabs-logo"
+        />
+        <div>
+          <h2 id="tituloDrawerComanda">Comanda de Evento</h2>
+          <p class="drawer-subtitle">Cruzamento em tempo real · Orçamento via WhatsApp</p>
+        </div>
+      </div>
+      <button type="button" class="modal-close-btn" id="btnFecharComanda" aria-label="Fechar comanda">✕</button>
+    </div>
+
+    <div class="drawer-body">
+      <!-- 1. Drinks na Comanda -->
+      <section class="comanda-block">
+        <div class="comanda-block-header">
+          <h3>1. Cardápio Escolhido (<span id="comandaQtdDrinks">0</span>)</h3>
+          <button type="button" class="link-button" id="btnVoltarCatalogoDrawer">+ Adicionar drinks</button>
+        </div>
+
+        <div id="comandaVaziaBox" class="empty-comanda-box">
+          <p>Sua comanda ainda está vazia.</p>
+          <button type="button" class="btn btn-primary btn-sm" id="btnExplorarVazio">Ver o cardápio de drinks</button>
+        </div>
+
+        <div id="listaDrinksComanda" class="comanda-drinks-list" hidden></div>
+        <div id="avisosCardapioBox" class="comanda-alerts" hidden></div>
+      </section>
+
+      <!-- 2. Parâmetros da Festa e Fornecedor -->
+      <form id="formComanda" class="comanda-form">
+        <section class="comanda-block">
+          <h3>2. Quem vai fornecer os ingredientes?</h3>
+          <p class="field-helper">Isso define se calculamos a sua lista de compras ou o fornecimento completo do Fab's Bar:</p>
+
+          <div class="supplier-options">
+            <label class="supplier-radio-card">
+              <input type="radio" name="fornecedor" value="barman" checked />
+              <div>
+                <strong>Fab's Bar fornece tudo</strong>
+                <span>Levamos bebidas, frutas, leite condensado, mixers, gelo e estrutura completa.</span>
+              </div>
+            </label>
+
+            <label class="supplier-radio-card">
+              <input type="radio" name="fornecedor" value="cliente" />
+              <div>
+                <strong>Eu serei o fornecedor (Cliente)</strong>
+                <span>Você compra os insumos pela lista calculada abaixo e contrata as horas do barman.</span>
+              </div>
+            </label>
+          </div>
+        </section>
+
+        <section class="comanda-block">
+          <h3>3. Dados e Horário da Festa</h3>
+
+          <div class="form-row-2">
+            <div>
+              <label for="cmdNome">Seu Nome *</label>
+              <input type="text" id="cmdNome" class="form-input" placeholder="Ex: Ana Souza" required />
+            </div>
+            <div>
+              <label for="cmdTelefone">Seu WhatsApp (opcional)</label>
+              <input type="tel" id="cmdTelefone" class="form-input" placeholder="(31) 99999-9999" />
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div>
+              <label for="cmdData">Data da Festa *</label>
+              <input type="date" id="cmdData" class="form-input" required />
+            </div>
+            <div>
+              <label for="cmdHoraInicio">Hora de Início do Bar *</label>
+              <input type="time" id="cmdHoraInicio" class="form-input" value="20:00" required />
+            </div>
+          </div>
+
+          <p id="statusAgendaMsg" class="agenda-badge agenda-pendente">
+            Selecione a data da festa para consultar a agenda.
+          </p>
+
+          <div class="form-row-2">
+            <div>
+              <label for="cmdDuracao">Horas de Serviço do Barman *</label>
+              <select id="cmdDuracao" class="form-input">
+                <option value="3">3 horas de festa</option>
+                <option value="4" selected>4 horas de festa</option>
+                <option value="5">5 horas de festa</option>
+                <option value="6">6 horas de festa</option>
+                <option value="8">8 horas de festa</option>
+              </select>
+            </div>
+            <div>
+              <label for="cmdConvidados">Nº Estimado de Convidados *</label>
+              <input type="number" id="cmdConvidados" class="form-input" min="10" max="500" step="5" value="50" required />
+            </div>
+          </div>
+
+          <div>
+            <label for="cmdLocal">Local / Endereço da Festa *</label>
+            <input
+              type="text"
+              id="cmdLocal"
+              class="form-input"
+              placeholder="Bairro, salão de festas ou endereço completo"
+              required
+            />
+          </div>
+
+          <div>
+            <label for="cmdObservacoes">Especificações / Observações do Pedido</label>
+            <textarea
+              id="cmdObservacoes"
+              rows="2"
+              class="form-input"
+              placeholder="Ex: Aniversário, preferência por mais drinks sem álcool, local possui freezer..."
+            ></textarea>
+          </div>
+        </section>
+
+        <!-- 4. Painel de Cruzamento de Dados em Tempo Real -->
+        <section class="comanda-block live-crossing-panel">
+          <div class="crossing-header">
+            <h3>4. Especificações Cruzadas em Tempo Real</h3>
+            <span class="live-dot" title="Sincronizado com a API">● Tempo Real</span>
+          </div>
+
+          <div class="specs-kpi-grid">
+            <div class="spec-kpi">
+              <span class="spec-label">Cronograma do Bar</span>
+              <strong id="specHorario">20:00 às 00:00</strong>
+              <small id="specMontagem">Montagem às 19:00</small>
+            </div>
+            <div class="spec-kpi">
+              <span class="spec-label">Saída Estimada</span>
+              <strong id="specDoses">0 drinks</strong>
+              <small id="specEquipe">1 bartender(s) · ~0 kg de gelo</small>
+            </div>
+          </div>
+
+          <div class="insumos-box">
+            <h4 id="tituloListaInsumos">Mapa de Insumos Cruzados</h4>
+            <ul id="listaInsumosCruzados" class="insumos-list">
+              <li class="muted-item">Selecione ao menos 1 drink para cruzar os ingredientes e volumes.</li>
+            </ul>
+          </div>
+
+          <details class="whatsapp-preview-details">
+            <summary>Ver prévia exata da mensagem da comanda para o WhatsApp</summary>
+            <pre id="previaTextoWhatsapp" class="whatsapp-preview-pre"></pre>
+          </details>
+        </section>
+
+        <p id="erroComandaMsg" class="form-error-banner" hidden></p>
+        <div id="sucessoComandaBox" class="comanda-success-banner" hidden></div>
+
+        <div class="drawer-footer-actions">
+          <button type="submit" class="btn btn-whatsapp btn-block" id="btnEnviarComandaWhatsapp">
+            REGISTRAR COMANDA E ENVIAR NO WHATSAPP
+          </button>
+          <button type="button" class="btn btn-dark btn-block" id="btnContinuarEscolhendo">
+            VOLTAR AO CARDÁPIO
+          </button>
+        </div>
+      </form>
+    </div>
+  </aside>
+
+  <!-- ================= MODAL POLÍTICAS E TERMOS ================= -->
+  <div class="modal-backdrop" id="modalTermos" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="tituloTermos">
+      <button type="button" class="modal-close-btn" id="btnFecharTermos" aria-label="Fechar termos">✕</button>
+      <h2 id="tituloTermos" class="terms-title">Políticas e Termos — Fab's Bar</h2>
+      <div class="terms-content">
+        <p><strong>1. Orçamento e Reserva de Data:</strong> O envio da comanda pelo site registra o seu pedido em nosso sistema e inicia o atendimento via WhatsApp. A reserva definitiva da data e o pagamento são combinados diretamente com a equipe do Fab's Bar.</p>
+        <p><strong>2. Modalidade de Fornecimento:</strong> Caso o anfitrião opte por fornecer os insumos, nossa plataforma calcula uma estimativa técnica baseada no número de convidados, horas de festa e versões com/sem álcool escolhidas.</p>
+        <p><strong>3. Consumo Responsável:</strong> Bebidas alcoólicas são servidas exclusivamente para maiores de 18 anos. Nossos drinks cremosos e o Tropical Fizz contam com opção sem álcool para atender todos os convidados.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
